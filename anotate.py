@@ -4,6 +4,7 @@ from ultralytics import YOLO
 # Phone camera stream URL
 url_ip_webcam = "http://192.168.0.159:8080/video"
 url_Droid_cam = "http://192.168.0.159:4747/video"
+url_video_local = "SampleVid.mp4"
 
 model = YOLO("yolov8n.pt")
 
